@@ -1,12 +1,12 @@
-/*  Fortailwind css */
+/* For swiper slider */
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+/* google font */
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+/* For tailwind css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-
-/* For  swiper silder */
-@import 'swiper/swiper-bundle.min.css';
-
-
-/* google font  */
-@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
