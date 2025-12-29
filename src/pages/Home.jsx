@@ -21,7 +21,6 @@ function Home() {
                 <section className="w-full h-screen">
                     <Slider />
                 </section>
-
                 {/* SwipeCards Section */}
                 <section className="w-full">
                     <section className="mt-[-4rem] relative z-10">
@@ -62,14 +61,14 @@ function Home() {
             <div className="hero-section">
                 <Hero />
             </div>
-         <div className="title">
-            <Title/>
-         </div>
+            <div className="title">
+                <Title />
+            </div>
             <div className="specal-offer">
-                <Offer/>
+                <Offer />
             </div>
             <div className="footer">
-                <Footer/>
+                <Footer />
             </div>
         </>
     )
