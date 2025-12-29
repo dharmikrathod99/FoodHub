@@ -1,10 +1,14 @@
 /* For swiper slider */
-@import 'swiper/css';
+/* @import 'swiper/css';
 @import 'swiper/css/navigation';
-@import 'swiper/css/pagination';
+@import 'swiper/css/pagination'; */
 
 /* google font */
-@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap'); */
+
+
+
+
 
 /* For tailwind css */
 @tailwind base;
